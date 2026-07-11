@@ -2,8 +2,8 @@
 
 # Stellar Crew — Downloads
 
-Your organization on the bridge: video calls, voice calls, chat, meetings and
-a shared whiteboard, all from the company org chart.
+Your organization on the bridge: video calls, voice calls, chat, encrypted
+file sharing, meetings and a shared whiteboard, all from the company org chart.
 
 ## 📥 Download the app
 
